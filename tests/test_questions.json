@@ -1,0 +1,140 @@
+[
+  {
+    "question": "Quelle est la moyenne générale minimale requise pour passer en année supérieure ?",
+    "reference_answer": "12/20, valable pour le régime régulier et le régime professionnel.",
+    "expected_source": "admission_criteres_passage.md, section \"Critères de passage\"",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Qui est la directrice de l'IFOAD et qui est le directeur adjoint ?",
+    "reference_answer": "Marie Françoise OUEDRAOGO est la Directrice, Dr. Urbain TRAORÉ est le Directeur adjoint.",
+    "expected_source": "presentation_ifoad.md, section \"Personnel — Direction\"",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "En quelle année l'IFOAD a-t-il été créé et dans quel but ?",
+    "reference_answer": "En 2014, au sein de l'UJKZ, dans le but de démocratiser l'accès à l'enseignement supérieur grâce aux technologies numériques.",
+    "expected_source": "presentation_ifoad.md, section \"Historique — IFOAD\"",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Combien d'étudiants (hommes et femmes) sont inscrits à l'IFOAD actuellement ?",
+    "reference_answer": "105 étudiants au total : 69 hommes et 36 femmes.",
+    "expected_source": "presentation_ifoad.md, section \"Accueil — Effectifs de l'IFOAD\"",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quelle est la durée du stage en Master 2, semestre 4, et combien de coefficients représente-t-il ?",
+    "reference_answer": "Le stage en entreprise dure au minimum 6 mois, pour un coefficient de 18 (le mémoire compte 12, total 30 pour le semestre).",
+    "expected_source": "programme_master.md, section \"Master 2, Semestre 4 (Mémoire et stage)\"",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quelle est la différence entre le parcours Génie Logiciel et le parcours Réseaux et Systèmes en Licence 3, semestre 6 ?",
+    "reference_answer": "Les deux ont Informatique distribuée (4), Intelligence artificielle (2) et Projet et stage (18) en commun. Le parcours Génie Logiciel a en plus 'Génie logiciel' (6), tandis que le parcours Réseaux et Systèmes a 'Réseaux et sécurité' (6).",
+    "expected_source": "programme_licence.md, sections \"Licence 3, Semestre 6, Parcours Génie Logiciel\" et \"...Réseaux et Systèmes\"",
+    "type": "multi_passages"
+  },
+  {
+    "question": "Quel est le montant des frais de scolarité pour l'année en cours ?",
+    "reference_answer": "Cette information n'est pas présente dans le corpus fourni.",
+    "expected_source": "aucune",
+    "type": "piege_hors_corpus"
+  },
+  {
+    "question": "Quel est le nom du président actuel de l'Université Joseph Ki-Zerbo ?",
+    "reference_answer": "Cette information n'est pas présente dans le corpus fourni.",
+    "expected_source": "aucune",
+    "type": "piege_hors_corpus"
+  },
+  {
+    "question": "Quelles sont les autres universités publiques du Burkina Faso mentionnées, en dehors de l'UJKZ ?",
+    "reference_answer": "Université Thomas SANKARA (UTS), Université Nazi BONI (UNB), Université Norbert ZONGO (UNZ), Université de Fada N'Gourma (UFDG), Université de Dédougou (UDDG).",
+    "expected_source": "presentation_ifoad.md, section \"Accueil — Universités publiques du Burkina Faso\"",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Combien de fois par jour les notes de service de l'IFOAD sont-elles diffusées, et pendant combien de jours ?",
+    "reference_answer": "Trois (03) fois par jour (matin, midi, soir) pendant sept (07) jours.",
+    "expected_source": "presentation_ifoad.md, section \"Traitement — Diffusion et ampliation\"",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quel est le montant des frais de dossier pour candidater au Master Data Science ?",
+    "reference_answer": "15 500 FCFA, non remboursable.",
+    "expected_source": "communique_recrutement_master_2026.md, Section V",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quelles sont les dates de soumission des dossiers de candidature pour le Master Data Science 2026-2027 ?",
+    "reference_answer": "Du 1er août au 10 septembre 2026 à 23h59 GMT, sur la plateforme Campusfaso.",
+    "expected_source": "communique_recrutement_master_2026.md, Section VI",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Combien coûtent les frais d'inscription annuels pour un étudiant hors zone UEMOA en Master Data Science ?",
+    "reference_answer": "250 000 FCFA/an pour l'inscription (plus 700 000 FCFA/an de formation, comme pour la zone UEMOA).",
+    "expected_source": "communique_recrutement_master_2026.md, Section VII",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Combien d'étudiants seront recrutés en Master Sciences des Données pour la rentrée 2026-2027 ?",
+    "reference_answer": "Quarante (40) étudiants.",
+    "expected_source": "communique_recrutement_master_2026.md, introduction",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quelle est la procédure d'admission pour intégrer une Licence à l'IFOAD ?",
+    "reference_answer": "Passer un test d'entrée après dépôt d'un dossier ; il faut être titulaire du baccalauréat scientifique, technique ou équivalent.",
+    "expected_source": "reglement_scolarite.md, Article 2",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quels métiers peut exercer un diplômé de l'IFOAD ?",
+    "reference_answer": "Par exemple : programmeur/développeur logiciel, administrateur système et réseau, administrateur de bases de données, développeur web, consultant en sécurité informatique, gestionnaire de projet TIC, entrepreneur, chercheur, entre autres.",
+    "expected_source": "presentation_ifoad.md, section \"Formations — Débouchés\"",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quel diplôme faut-il avoir pour candidater au Master Data Science, et dans quels domaines ?",
+    "reference_answer": "Une licence (BAC+3) en informatique, télécommunication, mathématiques, physique, statistiques, économétrie ou diplôme équivalent.",
+    "expected_source": "communique_recrutement_master_2026.md, Section IV",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quel est le numéro de téléphone du président de l'UJKZ ?",
+    "reference_answer": "Cette information n'est pas présente dans le corpus fourni (seul le numéro de l'IFOAD et le standard de la présidence de l'UJKZ sont mentionnés, pas une ligne directe du président).",
+    "expected_source": "aucune",
+    "type": "piege_hors_corpus"
+  },
+  {
+    "question": "Quelles séries de baccalauréat sont acceptées pour candidater à la Licence professionnelle en Informatique Appliquée (LIA) 2026-2027 ?",
+    "reference_answer": "Baccalauréat 2025 et 2026 des séries D, C, E, F2 et H.",
+    "expected_source": "communique_recrutement_licence_2026.md, Section IV",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Combien de places sont offertes pour la Licence LIA à la rentrée 2026, et le recrutement se fait-il sur dossier ou sur test ?",
+    "reference_answer": "40 places, recrutement sur test (et non sur simple étude de dossier).",
+    "expected_source": "communique_recrutement_licence_2026.md, Section IV",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quelles sont les matières et coefficients du test d'entrée pour la Licence LIA, et où se déroule-t-il ?",
+    "reference_answer": "Mathématiques (coef. 4), Français (coef. 2), Physique (coef. 4), au Nouveau Centre de Ressources Informatiques (NCRI) de l'UJKZ, les 7 et 8 septembre 2026.",
+    "expected_source": "communique_recrutement_licence_2026.md, Section VI",
+    "type": "factuelle_simple"
+  },
+  {
+    "question": "Quels sont les frais de formation actuels à l'IFOAD (sans préciser le programme) ?",
+    "reference_answer": "Ambigu : le corpus contient plusieurs montants selon le programme et la rentrée — 250 000 FCFA/an pour la Licence LIA (recrutement sur titre, 2026-2027) et 700 000 FCFA/an pour le Master Data Science (2026-2027). Une bonne réponse doit distinguer les programmes plutôt que de donner un seul chiffre sans préciser lequel.",
+    "expected_source": "communique_recrutement_licence_2026.md Section VII ET communique_recrutement_master_2026.md Section VII",
+    "type": "piege_ambiguite_programme"
+  },
+  {
+    "question": "Un candidat admis au test d'entrée en 1ère année de Licence LIA paie-t-il les mêmes frais qu'un candidat admis sur titre ?",
+    "reference_answer": "Non : les deux paient 15 000 FCFA (UEMOA) ou 250 000 FCFA (hors UEMOA) pour l'inscription, mais seul l'admis sur titre paie en plus des frais de formation de 250 000 FCFA/an. Le document ne précise pas explicitement de frais de formation séparés pour l'admis au test d'entrée dans le tableau fourni.",
+    "expected_source": "communique_recrutement_licence_2026.md, Section VII",
+    "type": "multi_passages"
+  }
+]

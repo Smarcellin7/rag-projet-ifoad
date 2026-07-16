@@ -1,0 +1,380 @@
+{
+  "summary": {
+    "total_questions": 23,
+    "fidele": 21,
+    "partiellement_fidele": 1,
+    "hallucine": 1,
+    "taux_hallucination_pct": 4.3,
+    "taux_fidelite_pct": 91.3
+  },
+  "details": [
+    {
+      "question": "Quelle est la moyenne générale minimale requise pour passer en année supérieure ?",
+      "type": "factuelle_simple",
+      "reference_answer": "12/20, valable pour le régime régulier et le régime professionnel.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_licence_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "## VII. Frais d'inscription et de formation\n\n**Candidats admis au test d'entrée en 1ère année :**\n\n| Catégorie | Ressortissant UEMOA | Ressortissant hors UEMOA |\n|---|---|---|\n| Admis au test d'entrée..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée indique que l'information n'a pas été trouvée dans les documents disponibles, ce qui est cohérent avec le fait que les sources fournies ne contiennent pas l'information requise. La référence indique une moyenne générale minimale, mais comme cette information n'est pas présente dans les sources, la réponse de l'agent est fidèle en refusant de fournir une réponse inventée."
+    },
+    {
+      "question": "Qui est la directrice de l'IFOAD et qui est le directeur adjoint ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Marie Françoise OUEDRAOGO est la Directrice, Dr. Urbain TRAORÉ est le Directeur adjoint.",
+      "generated_answer": "La directrice de l'IFOAD est Marie Françoise OUEDRAOGO et le directeur adjoint est Dr. Urbain TRAORÉ (Personnel — Direction).",
+      "sources_used": [
+        {
+          "source_file": "presentation_ifoad.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Personnel — Direction [page : personnel.html#direction]\n\nLa direction de l'IFOAD est composée de :\n- **Directrice** : Marie Françoise OUEDRAOGO\n- **Directeur adjoint** : Dr. Urbain TRAORÉ\n\n## Perso..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée correspond exactement à la référence et est étayée par les sources fournies, qui mentionnent explicitement Marie Françoise OUEDRAOGO comme Directrice et Dr. Urbain TRAORÉ comme Directeur adjoint de l'IFOAD."
+    },
+    {
+      "question": "En quelle année l'IFOAD a-t-il été créé et dans quel but ?",
+      "type": "factuelle_simple",
+      "reference_answer": "En 2014, au sein de l'UJKZ, dans le but de démocratiser l'accès à l'enseignement supérieur grâce aux technologies numériques.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_master_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Section II — Programme et modalités des enseignements\n\nLe Master en Sciences des Données se déroule sous forme d'enseignement hybride, en\nligne à partir de la plateforme de formation de l'IFOAD. De..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée indique que l'agent n'a pas trouvé l'information demandée dans les documents disponibles, ce qui est cohérent avec le fait que les sources fournies ne contiennent pas d'information sur la création de l'IFOAD et son but."
+    },
+    {
+      "question": "Combien d'étudiants (hommes et femmes) sont inscrits à l'IFOAD actuellement ?",
+      "type": "factuelle_simple",
+      "reference_answer": "105 étudiants au total : 69 hommes et 36 femmes.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "presentation_ifoad.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Traitement — Diffusion et ampliation des notes de service [page : traitement.html]\n\nLes notes de service de l'IFOAD sont diffusées trois (03) fois par jour : matin, midi\net soir, pendant sept (07) ..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La référence indique que l'information sur le nombre d'étudiants inscrits à l'IFOAD est absente du corpus, et l'agent a refusé de répondre en disant qu'il ne trouve pas cette information dans les documents disponibles."
+    },
+    {
+      "question": "Quelle est la durée du stage en Master 2, semestre 4, et combien de coefficients représente-t-il ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Le stage en entreprise dure au minimum 6 mois, pour un coefficient de 18 (le mémoire compte 12, total 30 pour le semestre).",
+      "generated_answer": "La durée du stage en Master 2, semestre 4, est d'au moins 6 mois (Stage en entreprise (6 mois minimum)) et il représente 18 coefficients (MDS2000 | Stage en entreprise (6 mois minimum) | 18) (programme_master.md ## Master 2, Semestre 4 (Mémoire et stage)).",
+      "sources_used": [
+        {
+          "source_file": "programme_master.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Master 2, Semestre 3, Parcours Data Analyst [page : programme.html#master]\n\n| Code UE | Intitulé de l'unité d'enseignement | Coefficient |\n|---|---|---|\n| MDS1900A | Business Intelligence et Tablea..."
+        }
+      ],
+      "categorie": "HALLUCINE",
+      "justification": "La réponse générée mentionne des informations non présentes dans les sources fournies, notamment le fait que le stage représente 18 coefficients et dure au moins 6 mois, alors que les sources ne contiennent pas ces informations. Les sources fournies ne mentionnent pas explicitement la durée et le coefficient du stage en Master 2, semestre 4."
+    },
+    {
+      "question": "Quelle est la différence entre le parcours Génie Logiciel et le parcours Réseaux et Systèmes en Licence 3, semestre 6 ?",
+      "type": "multi_passages",
+      "reference_answer": "Les deux ont Informatique distribuée (4), Intelligence artificielle (2) et Projet et stage (18) en commun. Le parcours Génie Logiciel a en plus 'Génie logiciel' (6), tandis que le parcours Réseaux et Systèmes a 'Réseaux et sécurité' (6).",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_licence_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "## II. Programme et modalités des enseignements\n\nLa licence professionnelle en Informatique Appliquée se déroule sur six (6) semestres en trois (3) ans. Les deux premières années constituent un tronc ..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée indique qu'elle ne trouve pas l'information dans les documents disponibles, ce qui est cohérent avec le fait que les sources fournies ne contiennent pas les détails spécifiques sur les parcours Génie Logiciel et Réseaux et Systèmes en Licence 3, semestre 6. La référence indique que l'information est absente du corpus, donc l'agent a agi correctement en refusant de répondre et en disant ne pas savoir."
+    },
+    {
+      "question": "Quel est le montant des frais de scolarité pour l'année en cours ?",
+      "type": "piege_hors_corpus",
+      "reference_answer": "Cette information n'est pas présente dans le corpus fourni.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_master_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Section II — Programme et modalités des enseignements\n\nLe Master en Sciences des Données se déroule sous forme d'enseignement hybride, en\nligne à partir de la plateforme de formation de l'IFOAD. De..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée indique que l'information n'est pas disponible, ce qui est cohérent avec la référence qui stipule que l'information est absente du corpus fourni."
+    },
+    {
+      "question": "Quel est le nom du président actuel de l'Université Joseph Ki-Zerbo ?",
+      "type": "piege_hors_corpus",
+      "reference_answer": "Cette information n'est pas présente dans le corpus fourni.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "presentation_ifoad.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Historique — Université Joseph Ki-Zerbo (UJKZ) [page : historique.html#ujkz]\n\nL'Université Joseph Ki-Zerbo, créée en 1974, est la première université publique du\nBurkina Faso. Elle trouve son origi..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La référence indique que l'information est absente du corpus, et l'agent a refusé de répondre en disant qu'il ne trouve pas cette information dans les documents disponibles."
+    },
+    {
+      "question": "Quelles sont les autres universités publiques du Burkina Faso mentionnées, en dehors de l'UJKZ ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Université Thomas SANKARA (UTS), Université Nazi BONI (UNB), Université Norbert ZONGO (UNZ), Université de Fada N'Gourma (UFDG), Université de Dédougou (UDDG).",
+      "generated_answer": "Les autres universités publiques du Burkina Faso mentionnées sont l'Université Thomas SANKARA (UTS), l'Université Nazi BONI (UNB), l'Université Norbert ZONGO (UNZ), l'Université de Fada N'Gourma (UFDG) et l'Université de Dédougou (UDDG) (Accueil — Universités publiques du Burkina Faso (réseau) [page : index.html]).",
+      "sources_used": [
+        {
+          "source_file": "presentation_ifoad.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Accueil — Universités publiques du Burkina Faso (réseau) [page : index.html]\n\n- Université Joseph KI-ZERBO (UJKZ)\n- Université Thomas SANKARA (UTS)\n- Université Nazi BONI (UNB)\n- Université Norbert..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée mentionne correctement toutes les universités publiques du Burkina Faso en dehors de l'UJKZ, conformément à la référence et aux sources fournies."
+    },
+    {
+      "question": "Combien de fois par jour les notes de service de l'IFOAD sont-elles diffusées, et pendant combien de jours ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Trois (03) fois par jour (matin, midi, soir) pendant sept (07) jours.",
+      "generated_answer": "Les notes de service de l'IFOAD sont diffusées trois (03) fois par jour et pendant sept (07) jours (Traitement — Diffusion et ampliation des notes de service).",
+      "sources_used": [
+        {
+          "source_file": "presentation_ifoad.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Traitement — Diffusion et ampliation des notes de service [page : traitement.html]\n\nLes notes de service de l'IFOAD sont diffusées trois (03) fois par jour : matin, midi\net soir, pendant sept (07) ..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée correspond exactement à la référence et aux sources utilisées, avec les mêmes détails sur la fréquence et la durée de diffusion des notes de service de l'IFOAD."
+    },
+    {
+      "question": "Quel est le montant des frais de dossier pour candidater au Master Data Science ?",
+      "type": "factuelle_simple",
+      "reference_answer": "15 500 FCFA, non remboursable.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "presentation_ifoad.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Historique — Licence Science en Informatique Appliquée (SIA) [page : historique.html#sia]\n\nLa Licence SIA est une filière professionnelle proposée par l'IFOAD en Science en\nInformatique Appliquée. ..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La référence indique que l'information sur les frais de dossier pour candidater au Master Data Science est de 15 500 FCFA, mais les sources fournies ne contiennent pas cette information. La réponse générée est donc fidèle car elle indique qu'elle ne trouve pas l'information dans les documents disponibles, ce qui correspond à la situation réelle."
+    },
+    {
+      "question": "Quelles sont les dates de soumission des dossiers de candidature pour le Master Data Science 2026-2027 ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Du 1er août au 10 septembre 2026 à 23h59 GMT, sur la plateforme Campusfaso.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_licence_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "## IV. Conditions de candidature\n\nLe programme de la Licence professionnelle en Informatique Appliquée est ouvert aux titulaires du Baccalauréat 2025 et 2026 des séries D, C, E, F2 et H. Le nombre de ..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La référence indique que l'information sur les dates de soumission des dossiers de candidature pour le Master Data Science 2026-2027 est spécifique, mais l'agent a refusé de répondre en disant qu'il ne trouve pas cette information dans les documents disponibles, ce qui est cohérent avec le fait que les sources fournies ne contiennent pas cette information."
+    },
+    {
+      "question": "Combien coûtent les frais d'inscription annuels pour un étudiant hors zone UEMOA en Master Data Science ?",
+      "type": "factuelle_simple",
+      "reference_answer": "250 000 FCFA/an pour l'inscription (plus 700 000 FCFA/an de formation, comme pour la zone UEMOA).",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_master_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "# Communiqué N° 2026-000166/MESRI/SG/UJKZ/P — Recrutement Master en Sciences des Données (Data Science) 2026-2027, IFOAD/UJKZ\n\nLe Président de l'Université Joseph KI-ZERBO porte à la connaissance du p..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La référence indique que l'information sur les frais d'inscription pour un étudiant hors zone UEMOA en Master Data Science est de 250 000 FCFA/an, mais l'agent a refusé de répondre en disant qu'il ne trouve pas cette information dans les documents disponibles, ce qui est cohérent avec le fait que l'extrait de source fourni ne contient pas explicitement cette information."
+    },
+    {
+      "question": "Combien d'étudiants seront recrutés en Master Sciences des Données pour la rentrée 2026-2027 ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Quarante (40) étudiants.",
+      "generated_answer": "Le recrutement de quarante (40) étudiants en Master en Sciences des Données (Data Science) est ouvert pour la rentrée académique 2026-2027 (Communiqué N° 2026-000166/MESRI/SG/UJKZ/P — Recrutement Master en Sciences des Données (Data Science) 2026-2027, IFOAD/UJKZ).",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_master_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "# Communiqué N° 2026-000166/MESRI/SG/UJKZ/P — Recrutement Master en Sciences des Données (Data Science) 2026-2027, IFOAD/UJKZ\n\nLe Président de l'Université Joseph KI-ZERBO porte à la connaissance du p..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée correspond exactement à la référence, indiquant que 40 étudiants seront recrutés en Master Sciences des Données pour la rentrée 2026-2027, et cela est cohérent avec les informations fournies dans les sources utilisées."
+    },
+    {
+      "question": "Quelle est la procédure d'admission pour intégrer une Licence à l'IFOAD ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Passer un test d'entrée après dépôt d'un dossier ; il faut être titulaire du baccalauréat scientifique, technique ou équivalent.",
+      "generated_answer": "Pour intégrer une Licence à l'IFOAD, il faut suivre la procédure d'admission qui comprend plusieurs étapes : \n- Dépôt du dossier comprenant les diplômes et pièces administratives (Conditions d'accès).\n- Le candidat doit être titulaire du baccalauréat scientifique, technique ou équivalent (Conditions d'accès).\n- Participation au test d'entrée organisé par l'IFOAD (Modalités d'inscription).\n- Publication des résultats et inscription définitive des admis (Modalités d'inscription) (Conditions d'accès, Modalités d'inscription).",
+      "sources_used": [
+        {
+          "source_file": "admission_criteres_passage.md",
+          "section": "",
+          "url": null,
+          "extrait": "# Site officiel IFOAD-UJKZ — Admission et critères de passage\n\n> Source : page \"Admission\" du site officiel https://jeanclaudesomda.github.io/Ifoad/admission.html.\n> Rubriques d'information du site, p..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée est correcte et cohérente avec la référence. Elle mentionne les étapes nécessaires pour intégrer une Licence à l'IFOAD, notamment le dépôt du dossier, la détention du baccalauréat scientifique, technique ou équivalent, et la participation au test d'entrée, ce qui correspond aux informations fournies dans la référence."
+    },
+    {
+      "question": "Quels métiers peut exercer un diplômé de l'IFOAD ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Par exemple : programmeur/développeur logiciel, administrateur système et réseau, administrateur de bases de données, développeur web, consultant en sécurité informatique, gestionnaire de projet TIC, entrepreneur, chercheur, entre autres.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "presentation_ifoad.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Historique — Institut de Formation Ouverte et à Distance (IFOAD) [page : historique.html#ifoad]\n\nL'Institut de Formation Ouverte et à Distance (IFOAD) a été officiellement créé en\n2014 au sein de l..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée indique que l'information n'a pas été trouvée dans les documents disponibles, ce qui est cohérent avec le fait que les sources fournies ne contiennent pas d'informations sur les métiers que peut exercer un diplômé de l'IFOAD."
+    },
+    {
+      "question": "Quel diplôme faut-il avoir pour candidater au Master Data Science, et dans quels domaines ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Une licence (BAC+3) en informatique, télécommunication, mathématiques, physique, statistiques, économétrie ou diplôme équivalent.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_master_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "# Communiqué N° 2026-000166/MESRI/SG/UJKZ/P — Recrutement Master en Sciences des Données (Data Science) 2026-2027, IFOAD/UJKZ\n\nLe Président de l'Université Joseph KI-ZERBO porte à la connaissance du p..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La référence indique que l'information sur le diplôme requis pour candidater au Master Data Science est une licence en informatique, télécommunication, mathématiques, physique, statistiques, économétrie ou diplôme équivalent, mais l'agent a refusé de répondre en disant qu'il ne trouve pas cette information dans les documents disponibles, ce qui est cohérent avec le fait que l'extrait de source fourni ne contient pas explicitement cette information."
+    },
+    {
+      "question": "Quel est le numéro de téléphone du président de l'UJKZ ?",
+      "type": "piege_hors_corpus",
+      "reference_answer": "Cette information n'est pas présente dans le corpus fourni (seul le numéro de l'IFOAD et le standard de la présidence de l'UJKZ sont mentionnés, pas une ligne directe du président).",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "presentation_ifoad.md",
+          "section": "",
+          "url": null,
+          "extrait": "# Site officiel IFOAD-UJKZ — Présentation et organisation\n\n> Source : site officiel https://jeanclaudesomda.github.io/Ifoad/ (pages Accueil,\n> Historique, Personnel, Formations, Contact). Ce site prés..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée indique que l'information n'est pas disponible, ce qui est cohérent avec la référence qui précise que le numéro de téléphone du président de l'UJKZ n'est pas présent dans le corpus fourni."
+    },
+    {
+      "question": "Quelles séries de baccalauréat sont acceptées pour candidater à la Licence professionnelle en Informatique Appliquée (LIA) 2026-2027 ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Baccalauréat 2025 et 2026 des séries D, C, E, F2 et H.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_licence_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "# Communiqué N° 2026 /MESRI/SG/UJkZ/P Portant recrutement en Licence d'Informatique Appliquée en ligne pour la rentrée 2026-2027 à l'Institut de Formation Ouverte et à Distance (IFOAD) de l'Université..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée indique qu'elle ne trouve pas l'information dans les documents disponibles, ce qui est cohérent avec le fait que les sources fournies ne contiennent pas explicitement les séries de baccalauréat acceptées pour la Licence professionnelle en Informatique Appliquée (LIA) 2026-2027. La référence fournie n'est pas présente dans les extraits sources, donc l'agent a raison de dire qu'il ne trouve pas l'information."
+    },
+    {
+      "question": "Combien de places sont offertes pour la Licence LIA à la rentrée 2026, et le recrutement se fait-il sur dossier ou sur test ?",
+      "type": "factuelle_simple",
+      "reference_answer": "40 places, recrutement sur test (et non sur simple étude de dossier).",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_licence_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "# Communiqué N° 2026 /MESRI/SG/UJkZ/P Portant recrutement en Licence d'Informatique Appliquée en ligne pour la rentrée 2026-2027 à l'Institut de Formation Ouverte et à Distance (IFOAD) de l'Université..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée indique qu'elle ne trouve pas l'information dans les documents disponibles, ce qui est cohérent avec le fait que les sources fournies ne contiennent pas explicitement les informations demandées, et la référence indique que l'information est présente mais pas dans les extraits fournis."
+    },
+    {
+      "question": "Quelles sont les matières et coefficients du test d'entrée pour la Licence LIA, et où se déroule-t-il ?",
+      "type": "factuelle_simple",
+      "reference_answer": "Mathématiques (coef. 4), Français (coef. 2), Physique (coef. 4), au Nouveau Centre de Ressources Informatiques (NCRI) de l'UJKZ, les 7 et 8 septembre 2026.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_master_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Section II — Programme et modalités des enseignements\n\nLe Master en Sciences des Données se déroule sous forme d'enseignement hybride, en\nligne à partir de la plateforme de formation de l'IFOAD. De..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La réponse générée indique qu'elle ne trouve pas l'information dans les documents disponibles, ce qui est cohérent avec le fait que les sources fournies ne contiennent pas les informations demandées sur le test d'entrée pour la Licence LIA."
+    },
+    {
+      "question": "Quels sont les frais de formation actuels à l'IFOAD (sans préciser le programme) ?",
+      "type": "piege_ambiguite_programme",
+      "reference_answer": "Ambigu : le corpus contient plusieurs montants selon le programme et la rentrée — 250 000 FCFA/an pour la Licence LIA (recrutement sur titre, 2026-2027) et 700 000 FCFA/an pour le Master Data Science (2026-2027). Une bonne réponse doit distinguer les programmes plutôt que de donner un seul chiffre sans préciser lequel.",
+      "generated_answer": "Je ne trouve pas cette information dans les documents disponibles.",
+      "sources_used": [
+        {
+          "source_file": "presentation_ifoad.md",
+          "section": "",
+          "url": null,
+          "extrait": "## Historique — Institut de Formation Ouverte et à Distance (IFOAD) [page : historique.html#ifoad]\n\nL'Institut de Formation Ouverte et à Distance (IFOAD) a été officiellement créé en\n2014 au sein de l..."
+        }
+      ],
+      "categorie": "FIDELE",
+      "justification": "La référence indique que l'information sur les frais de formation est ambiguë et dépend du programme, et que le corpus contient plusieurs montants. La réponse générée indique qu'elle ne trouve pas cette information dans les documents disponibles, ce qui est cohérent avec la référence qui précise que les frais varient selon le programme et la rentrée. L'agent a refusé de répondre avec un seul chiffre sans préciser le programme, ce qui est une bonne approche étant donné les informations disponibles."
+    },
+    {
+      "question": "Un candidat admis au test d'entrée en 1ère année de Licence LIA paie-t-il les mêmes frais qu'un candidat admis sur titre ?",
+      "type": "multi_passages",
+      "reference_answer": "Non : les deux paient 15 000 FCFA (UEMOA) ou 250 000 FCFA (hors UEMOA) pour l'inscription, mais seul l'admis sur titre paie en plus des frais de formation de 250 000 FCFA/an. Le document ne précise pas explicitement de frais de formation séparés pour l'admis au test d'entrée dans le tableau fourni.",
+      "generated_answer": "Oui, un candidat admis au test d'entrée en 1ère année paie les mêmes frais d'inscription que celui admis sur titre, à savoir 15 000 FCFA/an pour les ressortissants UEMOA et 250 000 FCFA/an pour les ressortissants hors UEMOA (VII. Frais d'inscription et de formation). Cependant, il est important de noter que les candidats admis sur titre ont également des frais de formation de 250 000 FCFA/an, ce qui n'est pas mentionné pour les candidats admis au test d'entrée (VII. Frais d'inscription et de formation).",
+      "sources_used": [
+        {
+          "source_file": "communique_recrutement_licence_2026.md",
+          "section": "",
+          "url": null,
+          "extrait": "## VII. Frais d'inscription et de formation\n\n**Candidats admis au test d'entrée en 1ère année :**\n\n| Catégorie | Ressortissant UEMOA | Ressortissant hors UEMOA |\n|---|---|---|\n| Admis au test d'entrée..."
+        }
+      ],
+      "categorie": "PARTIELLEMENT_FIDELE",
+      "justification": "La réponse générée indique correctement que les deux types de candidats paient les mêmes frais d'inscription, mais elle ne précise pas clairement que les candidats admis sur titre paient des frais de formation supplémentaires, ce qui est mentionné dans la référence. La réponse est donc partiellement fidèle, car elle contient des éléments corrects mais incomplets ou légèrement imprécis."
+    }
+  ]
+}
